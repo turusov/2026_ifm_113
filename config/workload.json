@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "task_id": 1,
+      "app_type": "VideoAnalytics",
+      "arrival_time": 0.05,
+      "cpu_demand": 35.2,
+      "mem_demand": 512,
+      "data_in_size": 200,
+      "deadline": 150
+    },
+    {
+      "task_id": 2,
+      "app_type": "IoTTelemetry",
+      "arrival_time": 0.08,
+      "cpu_demand": 5.3,
+      "mem_demand": 64,
+      "data_in_size": 5,
+      "deadline": 1000
+    }
+  ]
+}
+
+

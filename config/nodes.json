@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "edge1",
+      "type": "edge",
+      "cpu_capacity": 100.0,
+      "cpu_available": 100.0,
+      "mem_capacity": 4096,
+      "mem_available": 4096,
+      "location": "zone_A"
+    },
+    {
+      "id": "edge2",
+      "type": "edge",
+      "cpu_capacity": 100.0,
+      "cpu_available": 100.0,
+      "mem_capacity": 4096,
+      "mem_available": 4096,
+      "location": "zone_A"
+    },
+    {
+      "id": "edge3",
+      "type": "edge",
+      "cpu_capacity": 150.0,
+      "cpu_available": 150.0,
+      "mem_capacity": 8192,
+      "mem_available": 8192,
+      "location": "zone_B"
+    },
+    {
+      "id": "cloud",
+      "type": "cloud",
+      "cpu_capacity": 1000.0,
+      "cpu_available": 1000.0,
+      "mem_capacity": 65536,
+      "mem_available": 65536,
+      "location": "remote"
+    }
+  ],
+  "links": [
+    {"source": "gateway", "destination": "edge1", "latency": 5.0, "bandwidth": 1000},
+    {"source": "gateway", "destination": "edge2", "latency": 8.0, "bandwidth": 1000},
+    {"source": "gateway", "destination": "edge3", "latency": 12.0, "bandwidth": 500},
+    {"source": "gateway", "destination": "cloud", "latency": 50.0, "bandwidth": 100},
+    {"source": "edge1", "destination": "edge2", "latency": 3.0, "bandwidth": 1000},
+    {"source": "edge1", "destination": "cloud", "latency": 45.0, "bandwidth": 100},
+    {"source": "edge2", "destination": "cloud", "latency": 45.0, "bandwidth": 100},
+    {"source": "edge3", "destination": "cloud", "latency": 40.0, "bandwidth": 100}
+  ]
+}
